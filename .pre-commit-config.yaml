@@ -1,0 +1,20 @@
+repos:
+- repo: https://github.com/pre-commit/pre-commit-hooks
+  rev: v6.0.0
+  hooks:
+  - id: check-executables-have-shebangs
+  - id: check-json
+  - id: check-symlinks
+  - id: end-of-file-fixer
+  - id: trailing-whitespace
+- repo: https://github.com/tofuutils/pre-commit-opentofu
+  rev: v2.4.2
+  hooks:
+    - id: tofu_fmt
+    - id: tofu_validate
+- repo: https://github.com/terraform-docs/terraform-docs
+  rev: v0.25.1
+  hooks:
+    - id: terraform-docs-go
+      args: [".", "--recursive-path", "modules"]
+      files: modules

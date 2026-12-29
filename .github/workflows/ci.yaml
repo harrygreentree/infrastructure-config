@@ -30,9 +30,5 @@ jobs:
         key: pre-commit-${{ hashFiles('.pre-commit-config.yaml') }}
     - name: Install Pre-commit
       run: pip install pre-commit==4.7.0
-    - name: Setup OpenTofu
-      uses: opentofu/setup-opentofu@v2
-      with:
-        tofu_version_file: .opentofu-version
     - name: Run Pre-commit Hooks
       run: pre-commit run --all-files --show-diff-on-failure

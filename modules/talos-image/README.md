@@ -1,10 +1,17 @@
 # talos-image
 
-No module yet.
+Builds a Talos image with system extensions using Image Factory.
 
 ## Usage
 
-No usage yet.
+```hcl
+module "image" {
+  source = "path/to/modules/talos-image"
+
+  talos_version = "v1.14.9"
+  extensions    = ["siderolabs/intel-ucode", "siderolabs/tailscale"]
+}
+```
 
 <!-- BEGIN TF_DOCS -->
 ## Providers

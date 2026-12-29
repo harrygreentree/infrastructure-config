@@ -4,7 +4,7 @@ recursive:
   enabled: true
   include-main: true
 
-dsections:
+sections:
   show: ["inputs", "outputs", "providers"]
 
 output:

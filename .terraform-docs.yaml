@@ -5,7 +5,7 @@ recursive:
   include-main: false
 
 sections:
-  show: ["inputs", "outputs", "providers"]
+  show: ["requirements", "providers", "inputs", "outputs"]
 
 output:
   file: "README.md"

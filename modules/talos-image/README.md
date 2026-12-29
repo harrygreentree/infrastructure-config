@@ -14,6 +14,13 @@ module "image" {
 ```
 
 <!-- BEGIN TF_DOCS -->
+## Requirements
+
+| Name | Version |
+| ---- | ------- |
+| terraform | >= 1.13.0 |
+| talos | ~> 0.12.0 |
+
 ## Providers
 
 No providers.

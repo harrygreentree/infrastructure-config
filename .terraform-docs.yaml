@@ -2,7 +2,7 @@ formatter: "markdown"
 
 recursive:
   enabled: true
-  include-main: true
+  include-main: false
 
 sections:
   show: ["inputs", "outputs", "providers"]
